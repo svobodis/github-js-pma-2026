@@ -37,6 +37,7 @@ class MainActivity : AppCompatActivity() {
             tasks = emptyList(),
             onChecked = { task -> toggleCompleted(task) },
             onDelete = { task -> deleteTask(task) },
+
         )
 
         binding.recyclerViewTasks.adapter = adapter
