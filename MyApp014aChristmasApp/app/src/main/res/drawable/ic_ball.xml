@@ -1,30 +1,9 @@
-<!--
-  ~ Copyright (C) 2026 The Android Open Source Project
-  ~
-  ~ Licensed under the Apache License, Version 2.0 (the "License");
-  ~ you may not use this file except in compliance with the License.
-  ~ You may obtain a copy of the License at
-  ~
-  ~      http://www.apache.org/licenses/LICENSE-2.0
-  ~
-  ~ Unless required by applicable law or agreed to in writing, software
-  ~ distributed under the License is distributed on an "AS IS" BASIS,
-  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-  ~ See the License for the specific language governing permissions and
-  ~ limitations under the License.
-  -->
-<vector xmlns:android="http://schemas.android.com/apk/res/android" android:height="24dp" android:tint="#000000" android:viewportHeight="24" android:viewportWidth="24" android:width="24dp">
-      
-    <path android:fillColor="@android:color/white" android:pathData="M6,4.01C3.58,5.84 2,8.73 2,12c0,1.46 0.32,2.85 0.89,4.11L6,14.31V4.01z"/>
-      
-    <path android:fillColor="@android:color/white" android:pathData="M11,11.42V2.05C9.94,2.16 8.93,2.43 8,2.84v10.32L11,11.42z"/>
-      
-    <path android:fillColor="@android:color/white" android:pathData="M12,13.15l-8.11,4.68c0.61,0.84 1.34,1.59 2.18,2.2L15,14.89L12,13.15z"/>
-      
-    <path android:fillColor="@android:color/white" android:pathData="M13,7.96v3.46l8.11,4.68c0.42,-0.93 0.7,-1.93 0.82,-2.98L13,7.96z"/>
-      
-    <path android:fillColor="@android:color/white" android:pathData="M8.07,21.2C9.28,21.71 10.6,22 12,22c3.34,0 6.29,-1.65 8.11,-4.16L17,16.04L8.07,21.2z"/>
-      
-    <path android:fillColor="@android:color/white" android:pathData="M21.92,10.81c-0.55,-4.63 -4.26,-8.3 -8.92,-8.76v3.6L21.92,10.81z"/>
-    
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="800dp"
+    android:height="800dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+  <path
+      android:pathData="M12,0A11.916,11.916 0,0 0,6 1.621a0.976,0.976 0,0 0,-0.131 0.08A11.975,11.975 0,1 0,12 0ZM21.022,16.285A16.256,16.256 0,0 1,9.8 15.69a9.961,9.961 0,0 1,2.369 -2.55,11.972 11.972,0 0,0 4.448,0.873 12.071,12.071 0,0 0,5.348 -1.25A9.906,9.906 0,0 1,21.022 16.285ZM21.875,10.503a9.988,9.988 0,0 1,-2.938 1.231A18.2,18.2 0,0 0,15.868 2.78,10.017 10.017,0 0,1 21.875,10.5ZM12.749,2.038a16.227,16.227 0,0 1,4.2 9.949,9.969 9.969,0 0,1 -4,-0.69A12.031,12.031 0,0 0,8.5 2.646,9.922 9.922,0 0,1 12,2C12.253,2 12.5,2.019 12.749,2.038ZM6.487,3.665A10.018,10.018 0,0 1,8.942 5.931a18.253,18.253 0,0 0,-6.708 8.2A9.957,9.957 0,0 1,6.487 3.665ZM3.356,17.005A16.261,16.261 0,0 1,9.976 7.65a9.954,9.954 0,0 1,0.993 3.891,12.033 12.033,0 0,0 -4.715,8.63A10.057,10.057 0,0 1,3.356 17.005ZM12,22a9.948,9.948 0,0 1,-3.772 -0.744A9.983,9.983 0,0 1,8.9 17.481,17.9 17.9,0 0,0 19.375,18.73 9.963,9.963 0,0 1,12 22Z"
+      android:fillColor="#000000"/>
 </vector>

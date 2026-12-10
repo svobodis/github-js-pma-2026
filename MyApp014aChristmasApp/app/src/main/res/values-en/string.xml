@@ -1,3 +1,49 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="app_name">Christmas Handball</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_dice">Challenge</string>
+    <string name="nav_tree">Tree</string>
+    <string name="nav_settings">Player</string>
+
+    <!-- Main screen (DiceFragment) -->
+    <string name="dice_header">Christmas Training – U12 Youth</string>
+    <string name="dice_initial_title">Roll the Christmas Ball!</string>
+    <string name="dice_initial_desc">Tap the button below to get your daily handball challenge.</string>
+    <string name="btn_roll">Roll the Ball</string>
+    <string name="btn_complete">Done! (+1 Star)</string>
+    <string name="toast_star_added">Awesome! You earned a Christmas star!</string>
+
+    <!-- Tree / Hall of Fame (TreeFragment) -->
+    <string name="tree_player_stars">Player %1$s already has %2$d stars!</string>
+    <string name="tree_level_1">The tree is waiting for its first ornaments. Go train!</string>
+    <string name="tree_level_2">Great start! The first lights are shining on the tree.</string>
+    <string name="tree_level_3">Christmas Handball Master! The tree lights up the whole arena.</string>
+
+    <!-- Settings (SettingsFragment) -->
+    <string name="settings_title">Player Profile</string>
+    <string name="settings_name_hint">Player name or nickname</string>
+    <string name="settings_jersey_hint">Jersey number</string>
+    <string name="btn_save">Save Profile</string>
+    <string name="btn_reset">Reset Stars</string>
+    <string name="toast_saved">Profile saved!</string>
+    <string name="toast_reset">Stars have been reset.</string>
+    <string name="default_player_name">Junior Player</string>
+
+    <!-- Handball Challenges -->
+    <string name="ch_1_title">Reindeer Slalom</string>
+    <string name="ch_1_desc">Dribble slalom around 3 cones for 30 seconds with your weaker hand without looking at the ball.</string>
+
+    <string name="ch_2_title">Comet Jump Shot</string>
+    <string name="ch_2_desc">Perform 15 three-step rhythms ending with a high jump shot motion.</string>
+
+    <string name="ch_3_title">Christmas Wall Pass</string>
+    <string name="ch_3_desc">25 fast passes against a wall in a low defensive stance (switch left and right hand).</string>
+
+    <string name="ch_4_title">Defend the Tree</string>
+    <string name="ch_4_desc">3x 20 seconds fast lateral defensive slides with hands up.</string>
+
+    <string name="ch_5_title">Under-the-Tree Feint</string>
+    <string name="ch_5_desc">Practice body feints around a chair 10 times to each side.</string>
 </resources>

@@ -1,3 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">MyApp014aChristmasApp</string>
+    <string name="app_name">Vánoční házená</string>
+
+    <!-- Spodní navigace -->
+    <string name="nav_dice">Výzva</string>
+    <string name="nav_tree">Stromeček</string>
+    <string name="nav_settings">Hráč</string>
+
+    <!-- Hlavní obrazovka (DiceFragment) -->
+    <string name="dice_header">Vánoční trénink – Mladší žáci</string>
+    <string name="dice_initial_title">Hoď vánočním míčem!</string>
+    <string name="dice_initial_desc">Klikni na tlačítko dole a vylosuj si dnešní házenkářskou výzvu.</string>
+    <string name="btn_roll">Hoď vánočním míčem</string>
+    <string name="btn_complete">Splněno! (+1 hvězdička)</string>
+    <string name="toast_star_added">Paráda! Získal jsi vánoční hvězdičku!</string>
+
+    <!-- Stromeček / Síň slávy (TreeFragment) -->
+    <string name="tree_player_stars">Hráč %1$s má už %2$d hvězdiček!</string>
+    <string name="tree_level_1">Stromeček zatím čeká na první ozdoby. Jdi trénovat!</string>
+    <string name="tree_level_2">Super začátek! Na stromečku už svítí první světýlka.</string>
+    <string name="tree_level_3">Mistr vánoční házené! Stromeček září na celou halu.</string>
+
+    <!-- Nastavení (SettingsFragment) -->
+    <string name="settings_title">Profil mladšího žáka</string>
+    <string name="settings_name_hint">Jméno nebo přezdívka hráče</string>
+    <string name="settings_jersey_hint">Číslo dresu</string>
+    <string name="btn_save">Uložit profil</string>
+    <string name="btn_reset">Vynulovat hvězdičky</string>
+    <string name="toast_saved">Profil uložen!</string>
+    <string name="toast_reset">Hvězdičky byly vynulovány.</string>
+    <string name="default_player_name">Mladší žák</string>
+
+    <!-- Házenkářské výzvy (Mladší žáci) -->
+    <string name="ch_1_title">Sobíkův slalom</string>
+    <string name="ch_1_desc">30 sekund dribluj slalom mezi 3 kužely (nebo bačkorami) slabší rukou bez koukání na míč.</string>
+
+    <string name="ch_2_title">Střela jako kometa</string>
+    <string name="ch_2_desc">15x proveď tříkrokový rytmus zakončený výskokem a nápřahem jako při střelbě z výskoku.</string>
+
+    <string name="ch_3_title">Vánoční přihrávka</string>
+    <string name="ch_3_desc">25x rychlá přihrávka o zeď v nízkém obranném postoji (střídej pravou a levou ruku).</string>
+
+    <string name="ch_4_title">Obrana stromečku</string>
+    <string name="ch_4_desc">3x 20 sekund rychlý přísunný krok do stran v obranném střehu s rukama nahoře.</string>
+
+    <string name="ch_5_title">Klička pod stromeček</string>
+    <string name="ch_5_desc">10x na každou stranu natrénuj klamání tělem (jednoduchou kličku) kolem židle.</string>
+
 </resources>
